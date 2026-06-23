@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+
+# WebJob package artifact
+*-webjob.zip
+
+# MSAL token cache contains a refresh token - never commit it
+*.bin
+msalcache*

@@ -1,0 +1,8 @@
+# Normalize line endings
+* text=auto
+
+*.cs    text diff=csharp
+*.json  text
+*.md    text
+*.ps1   text
+*.cmd   text eol=crlf
